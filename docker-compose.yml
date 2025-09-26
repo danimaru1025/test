@@ -1,0 +1,15 @@
+version: '3'
+#バージョン指定
+services:
+  view:
+  #コマンドを打つときに使う名前
+    build: ./
+    command: sh -c "npm run dev"
+    container_name: 'final_exam4_view'
+    ports:
+      - "3000:3000"
+    volumes:
+      - .:/app
+    stdin_open: true
+    tty: true
+    # user: "danimaru1025:danimaru1025"
